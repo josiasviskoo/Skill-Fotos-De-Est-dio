@@ -1,0 +1,7 @@
+{
+  "name": "estudio-fotos",
+  "owner": { "name": "estudio-fotos" },
+  "plugins": [
+    { "name": "estudio-fotos", "source": "./", "description": "Fotos de estúdio com identidade travada a partir de fotos de referência." }
+  ]
+}

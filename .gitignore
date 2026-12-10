@@ -1,0 +1,10 @@
+# fotos reais, referências de composição e resultados nunca vão para o git
+referencias/
+saida/
+pedidos/
+*.jpg
+*.jpeg
+*.png
+*.webp
+composicao/
+__pycache__/

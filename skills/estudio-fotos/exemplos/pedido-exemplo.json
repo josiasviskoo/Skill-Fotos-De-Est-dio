@@ -1,0 +1,26 @@
+{
+  "nome": "ensaio-praia",
+  "proporcao": "4:5",
+  "estilo_global": "warm summer editorial, Kodak Portra 400 film look",
+  "fotos": [
+    {
+      "id": "praia-caminhando",
+      "cena": "empty beach at golden hour, wet sand reflecting the sky, gentle waves",
+      "enquadramento": "corpo_inteiro",
+      "pose": "walking toward the camera, mid-stride, one hand brushing hair back",
+      "expressao": "relaxed natural smile, looking slightly off camera",
+      "roupa": "white linen shirt, beige linen shorts, barefoot",
+      "luz": "low warm sun from behind, soft rim light on the hair, fill from the sky",
+      "camera": "85mm lens, f/2.0, eye-level, shallow depth of field"
+    },
+    {
+      "id": "praia-retrato",
+      "cena": "beach, blurred ocean behind",
+      "enquadramento": "close",
+      "pose": "head slightly tilted, looking into the lens",
+      "roupa": "same white linen shirt",
+      "luz": "golden hour side light, warm",
+      "proporcao": "9:16"
+    }
+  ]
+}

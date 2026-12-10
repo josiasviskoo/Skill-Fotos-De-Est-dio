@@ -1,0 +1,87 @@
+{
+  "_sobre": "Setups de estúdio reais. Use no pedido com \"setup\": \"<chave>\". Preenchem cena, luz, câmera e acabamento quando a foto não traz esses campos.",
+  "high_key_branco": {
+    "descricao": "Fundo branco infinito estourado, limpo, catálogo/e-commerce",
+    "cena": "real photo studio, white seamless paper backdrop sweeping into the floor, backdrop lit to pure white, subtle soft contact shadow under the feet",
+    "luz": "large 150 cm octabox key slightly above eye level at 30 degrees, white V-flat fill on the opposite side, two strip boxes behind the subject blowing the backdrop to white, studio strobes",
+    "camera": "full-frame mirrorless camera, 85mm prime, f/8, 1/160 s, ISO 100, tethered studio capture",
+    "acabamento": "clean commercial color, true-to-life skin tones, light retouch only"
+  },
+  "cinza_rembrandt": {
+    "descricao": "Retrato clássico em fundo de tecido cinza pintado, luz Rembrandt",
+    "cena": "real photo studio, hand-painted mottled gray canvas backdrop a few meters behind the subject, slightly out of focus",
+    "luz": "Rembrandt lighting: medium softbox key at 45 degrees to the side and above, small triangle of light on the shadow-side cheek, no fill or a weak reflector, soft hair light from behind, 1:4 lighting ratio",
+    "camera": "full-frame camera, 105mm prime, f/4, 1/200 s, ISO 100",
+    "acabamento": "classic portrait look, rich midtones, natural skin with visible texture"
+  },
+  "low_key_preto": {
+    "descricao": "Fundo preto, dramático, luz recortando",
+    "cena": "real photo studio, black seamless backdrop falling to pure black, no visible floor",
+    "luz": "single gridded stripbox key from the side at 70 degrees, strong falloff, deep shadows, thin kicker light from behind on the opposite side outlining the jaw and shoulder",
+    "camera": "full-frame camera, 85mm prime, f/5.6, 1/200 s, ISO 100",
+    "acabamento": "moody contrast, preserved shadow detail, no crushed skin tones"
+  },
+  "clamshell_beauty": {
+    "descricao": "Beleza/close, luz por cima e rebatedor por baixo, catchlights duplos",
+    "cena": "real photo studio, light warm-gray paper backdrop close behind the subject",
+    "luz": "clamshell beauty lighting: silver beauty dish with diffusion sock directly in front and above, white reflector panel below the chin bouncing light up, round catchlight on top of the iris and a soft second catchlight below",
+    "camera": "full-frame camera, 100mm macro-capable lens, f/8, 1/200 s, ISO 100, close-up",
+    "acabamento": "beauty retouch kept realistic: pores, fine vellus hair and natural skin variation preserved"
+  },
+  "butterfly_paramount": {
+    "descricao": "Glamour clássico, sombra de borboleta sob o nariz",
+    "cena": "real photo studio, neutral mid-gray seamless paper backdrop with a soft circular light spot behind the head",
+    "luz": "butterfly (paramount) lighting: beauty dish centered above the camera pointing down at 45 degrees, small symmetrical shadow under the nose, background light with a grid making a soft halo",
+    "camera": "full-frame camera, 85mm prime, f/5.6, 1/200 s, ISO 100",
+    "acabamento": "timeless glamour, smooth tonal transitions, skin texture intact"
+  },
+  "loop_corporativo": {
+    "descricao": "Headshot corporativo/LinkedIn",
+    "cena": "real photo studio, light-gray seamless backdrop with a gentle gradient, darker at the edges",
+    "luz": "loop lighting: 120 cm octabox key at 35 degrees and slightly above, small nose shadow pointing down toward the cheek, large white reflector fill at 1:2 ratio, subtle background light",
+    "camera": "full-frame camera, 85mm prime, f/5.6, 1/200 s, ISO 100, eye-level",
+    "acabamento": "professional headshot, approachable, accurate skin tones, light retouch"
+  },
+  "split_dramatico": {
+    "descricao": "Metade do rosto na luz, metade na sombra",
+    "cena": "real photo studio, charcoal gray backdrop",
+    "luz": "split lighting: gridded strip softbox at 90 degrees to one side, the other half of the face in shadow, faint black flag to prevent spill",
+    "camera": "full-frame camera, 85mm prime, f/4, 1/200 s, ISO 100",
+    "acabamento": "dramatic, cinematic, natural skin"
+  },
+  "editorial_cor": {
+    "descricao": "Editorial de moda com fundo de papel colorido",
+    "cena": "real photo studio, saturated colored seamless paper backdrop (color given in the scene) sweeping into the floor, visible slight paper texture and gentle curve at the floor",
+    "luz": "large white umbrella key high and frontal, hard small fill-less shadow on the backdrop behind the subject, crisp editorial light",
+    "camera": "medium-format digital camera, 80mm lens, f/8, 1/125 s, ISO 100",
+    "acabamento": "magazine editorial color grade, punchy but realistic, film-like tonal roll-off"
+  },
+  "ciclorama_moda_corpo_inteiro": {
+    "descricao": "Corpo inteiro de moda em ciclorama, lookbook",
+    "cena": "real photo studio with a large white cyclorama wall, smooth floor curve, faint footprints and scuffs on the floor paint, soft shadow under the feet",
+    "luz": "two large parabolic umbrellas left and right at 45 degrees for even full-body light, cyc lights washing the wall evenly",
+    "camera": "full-frame camera, 50mm prime, f/8, 1/160 s, ISO 100, camera at waist height so legs are not distorted",
+    "acabamento": "lookbook catalog style, true colors of the garments, realistic fabric folds"
+  },
+  "janela_estudio_natural": {
+    "descricao": "Estúdio de luz natural (daylight studio), janela grande",
+    "cena": "daylight photo studio with a tall industrial window, white-washed brick wall, wooden floor, a simple stool",
+    "luz": "soft natural window light from the side, diffused by sheer curtain, white reflector on the shadow side, gentle falloff into the room",
+    "camera": "full-frame camera, 50mm prime, f/2.2, 1/250 s, ISO 400",
+    "acabamento": "airy natural tones, slight film grain, nothing over-processed"
+  },
+  "preto_e_branco_classico": {
+    "descricao": "Retrato P&B de estúdio",
+    "cena": "real photo studio, dark gray backdrop",
+    "luz": "single large softbox at 45 degrees with a white reflector, soft hair light",
+    "camera": "full-frame camera, 85mm prime, f/4, 1/200 s, ISO 100",
+    "acabamento": "black and white conversion, deep blacks, fine grain like Ilford HP5, full tonal range"
+  },
+  "gel_colorido": {
+    "descricao": "Luz com gelatinas coloridas, criativo",
+    "cena": "real photo studio, dark gray backdrop lit with a colored gel gradient",
+    "luz": "key light with a magenta gel from one side, rim light with a cyan gel from the other side, background light with a blue gel, color mixing on the skin where the lights meet",
+    "camera": "full-frame camera, 85mm prime, f/4, 1/200 s, ISO 200",
+    "acabamento": "bold creative color, skin tones still believable in the neutral areas"
+  }
+}

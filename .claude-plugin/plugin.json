@@ -1,0 +1,5 @@
+{
+  "name": "estudio-fotos",
+  "version": "0.1.0",
+  "description": "Estúdio de fotos com identidade travada: fotos de referência de uma pessoa → novas fotos realistas da mesma pessoa em qualquer cena, via prompts prontos ou automático pelo Codex CLI."
+}
