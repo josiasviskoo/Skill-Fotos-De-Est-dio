@@ -53,15 +53,13 @@ Para as fotos parecerem saídas de um estúdio de verdade, e não de IA:
 - **Bloco de realismo** em todo prompt: catchlights com o formato da luz, sombra no chão, poros e pelinhos, fios soltos, dobras no tecido, profundidade de campo real e grão fino. Mais negativos contra o visual de IA: pele de porcelana, olhos grandes, simetria perfeita, HDR. Três modos: `estudio`, `lifestyle` e `celular`.
 - **Fotos de estúdio reais como referência de composição**: coloque em `composicao/` fotos de fotógrafos com o visual que você quer e use `"ref_composicao": "arquivo.jpg"`. O gerador copia o enquadramento, a pose, a luz, o fundo e a cor, mas não a pessoa da foto. Dicas de como escolher estão em `composicao.md`.
 
-Exemplo completo: [`exemplos/pedido-estudio.json`](skills/estudio-fotos/exemplos/pedido-estudio.json).
-
 ## 4. Faça o pedido
 
 Fale normalmente com o Claude Code:
 
 > "Usa a skill estudio-fotos. As fotos estão em `referencias/`. Quero 6 fotos: 3 na praia ao pôr do sol com camisa de linho branca, 2 em estúdio fundo cinza estilo LinkedIn e 1 na rua à noite com neon. Formato 4:5. Gera automático."
 
-O agente monta um roteiro em `pedidos/<nome>.json` (cena, enquadramento, pose, roupa, luz, câmera de cada foto), mostra para você e gera. Exemplo de pedido: [`skills/estudio-fotos/exemplos/pedido-exemplo.json`](skills/estudio-fotos/exemplos/pedido-exemplo.json). Ideias de cenas: [`references/cenas.md`](skills/estudio-fotos/references/cenas.md).
+O agente monta um roteiro em `pedidos/<nome>.json` (cena, enquadramento, pose, roupa, luz, câmera de cada foto), mostra para você e gera. O formato do pedido está em [`references/prompt-mestre.md`](skills/estudio-fotos/references/prompt-mestre.md). Ideias de cenas: [`references/cenas.md`](skills/estudio-fotos/references/cenas.md).
 
 ### Rodar os scripts direto (sem o agente)
 
@@ -123,13 +121,9 @@ skills/estudio-fotos/
 │   ├── cenas.md                  # biblioteca de cenas, luzes, poses, câmeras
 │   ├── setups-estudio.json       # 12 receitas reais de iluminação de estúdio
 │   └── composicao.md             # realismo: setups, modos e referências de composição
-├── scripts/
-│   ├── lote.py                   # pedido JSON → prompts → (opcional) imagens
-│   └── gerar.sh                  # 1 imagem via codex exec + $imagegen
-└── exemplos/
-    ├── identidade-exemplo.json
-    ├── pedido-exemplo.json
-    └── pedido-estudio.json
+└── scripts/
+    ├── lote.py                   # pedido JSON → prompts → (opcional) imagens
+    └── gerar.sh                  # 1 imagem via codex exec + $imagegen
 ```
 
 ## Créditos e referências
